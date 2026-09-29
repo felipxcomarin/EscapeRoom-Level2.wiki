@@ -1,30 +1,63 @@
-### 🕹️ NEXUS-9
+### 🐶 NEXUS-9: ESCAPE LABORATORY
 
-**🏠 Home.**
-* [[Home|Home]]
+### *A Educational 2D Programming Escape Room Game*
 
-**👥 Members.**
-* [[Juan Felipe Marin Restrepo|]]
-* [[Juan David Vinasco Perez|]]
-* [[Dylan Yesid Cardona Posada|]]
-* [[Karen Daniela Tamayo|]]
+![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-brightgreen) ![METHODOLOGY](https://img.shields.io/badge/METHODOLOGY-SCRUM-blue) ![FRONTEND](https://img.shields.io/badge/FRONTEND-FLUTTER%20%2F%20DART-02569B) ![BACKEND](https://img.shields.io/badge/BACKEND-NODE.JS%20%2F%20EXPRESS-339933) ![DATABASE](https://img.shields.io/badge/DATABASE-POSTGRESQL-4169E1) ![API](https://img.shields.io/badge/API-REST-000000) ![PROJECT MANAGEMENT](https://img.shields.io/badge/JIRA-PROJECT%20MANAGEMENT-0052CC) ![VERSION CONTROL](https://img.shields.io/badge/GITHUB-VERSION%20CONTROL-181717)
 
-**📊 Diagrams.**
-* [[Architecture diagram|Architecture-diagram]]
-* [[Components diagram|Components-diagram]]
-* [[Class diagram|Class-diagram]]
-* [[Deployment diagram|Deployment-diagram]]
-* [[Activity diagram|Activity-diagram]]
+### 🐶 Escape • Think • Solve • Win
 
-**🚪 Levels & Gameplay.**
-* [[Level 2 - Control Room|Level-2]]
-* [[Game Flow|Gameplay]]
+### 📖 About the Project
+NEXUS-9: Escape Laboratory is an academic software engineering project developed by students of the Analysis and Software Development (ADSO) program at SENA – Centro de Diseño Tecnológico e Innovación (CDTI).
 
-**📋 Mockups.**
-* [[UHW01 - Level 2 Logic Puzzles|UHW02]]
+The objective is to create an educational 2D Escape Room where players solve programming challenges, conditional puzzles, and logical sequences while cooperating to escape before time runs out.
 
-**📋 User's History.**
-* [[UHW01 - Level 2 Logic Puzzles|UHW02]]
+The project follows the Scrum Framework, uses Jira Software for project management, Git & GitHub for version control, and GitHub as the official project documentation platform.
 
-**Resources**
-* [[Technologies|Tecnologias]]
+### 🎮 Game Overview
+Story
+A brave female Jack Russell Terrier named K-9 wakes up trapped inside a mysterious high-tech laboratory filled with programming puzzles, encrypted terminals, and logical challenges.
+
+Every solved puzzle unlocks a new area.
+
+Every room teaches programming concepts.
+
+Time is running out...
+
+Can you escape?
+
+Main Features
+🐶 Female Jack Russell main character (K-9).
+
+🎮 2D Educational gameplay focused on click/tap interactions, inventory, and panels.
+
+🧩 Programming & Logic Puzzles featuring conditional statements (if/else), sequences, and code validation.
+
+🚪 Multi-level MVP structure including Control Room and logical challenges.
+
+### 🛠️ Tech Stack
+Frontend: Flutter / Dart
+
+Backend: Node.js / Express
+
+Database: PostgreSQL
+
+API Architecture: REST
+
+UI/UX Design: Figma / Canva
+
+Project Management: Jira Software
+
+Version Control: Git / GitHub
+
+API Testing: Postman
+
+### 👥 Development Team
+Juan Felipe Marín Restrepo — Scrum Master
+
+Dylan Yesid Cardona Posada — Developer
+
+Juan David Vinasco Pérez — Developer
+
+Karen Daniela Tamayo — Developer
+
+Project developed under academic guidelines for SENA ADSO.
