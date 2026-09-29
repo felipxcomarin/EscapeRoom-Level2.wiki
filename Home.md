@@ -69,7 +69,7 @@ Main Features
 
 ecture | Components Diagram (Frontend / Backend) |
 | :---: | :---: |
-|<img width="2481" height="1169" alt="Diagrama de arqui drawio" src="https://github.com/user-attachments/assets/b46e0a0b-f330-449f-b6b5-d4cd3b029fb7" /> | *[ 🖼️ Diagram Pending ]* |
+| *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
 | *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
 | **Activity / Level Flow Diagram** | |
