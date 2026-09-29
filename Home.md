@@ -65,9 +65,7 @@ Main Features
 
 ### 📌 System Diagrams
 
-| General Archit
-
-ecture | Components Diagram (Frontend / Backend) |
+| General Architecture | Components Diagram (Frontend / Backend) |
 | :---: | :---: |
 | *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
