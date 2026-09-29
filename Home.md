@@ -71,7 +71,7 @@ Main Features
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
 | *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
 | **Activity Diagram** | |
-| *[ 🖼️ Diagram Pending ]* | |
+|<img width="749" height="1256" alt="diagrama de actividades2 drawio" src="https://github.com/user-attachments/assets/d3973b84-7b86-407b-be0f-9f3c98699b49" />| |
 
 ### 🎨 UI/UX Mockups and Prototypes
 
