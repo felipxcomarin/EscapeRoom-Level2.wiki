@@ -67,11 +67,11 @@ Main Features
 
 | General Architecture | Components Diagram (Frontend / Backend) |
 | :---: | :---: |
-| *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
+|codigo de imagen aqui |codigo de imagen aqui |
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
-| *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
+| codigo de imagen aqui| codigo de imagen aqui |
 | **Activity / Level Flow Diagram** | |
-| *[ 🖼️ Diagram Pending ]* | |
+| codigo de imagen aqui | |
 
 ### 🎨 UI/UX Mockups and Prototypes
 
