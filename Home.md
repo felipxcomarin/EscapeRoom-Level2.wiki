@@ -73,13 +73,45 @@ Activity / Level Flow Diagram: (Insert image here)
 
 ### 🎨 UI/UX Mockups and Prototypes
 
-Main Screen / Menu: (Insert Figma design image here)
+Main Level Dashboard: 
+<img width="1159" height="751" alt="UH-01 (1)" src="https://github.com/user-attachments/assets/dc563787-e2d6-4f3d-a10b-30e6077477d7" />
+</br>
 
-Game Interface (Level 2 - Control Room): (Insert Figma design image here)
+First Puzzle Panel (Selection): 
+<img width="1159" height="751" alt="UH-02" src="https://github.com/user-attachments/assets/93663780-1570-4ea2-b41c-e1d583be007f" />
+</br>
 
-Puzzle Panel and Numeric Keypad: (Insert Figma design image here)
+First Puzzle Panel (Solved): 
+<img width="1159" height="751" alt="UH-03" src="https://github.com/user-attachments/assets/23ebaa55-ed16-40b3-ab5d-c23a8ad5132d" />
+</br>
 
-Aquí tienes las secciones traducidas al inglés con los emojis y palabras personalizadas para NEXUS-9, listas para copiar y pegar:
+First Puzzle Panel (Transition / Next):
+<img width="1159" height="751" alt="UH-04" src="https://github.com/user-attachments/assets/a49ee497-a813-4fa9-abb3-3352587a02d6" />
+</br>
+
+Second Puzzle Panel (Conditions):
+<img width="1159" height="751" alt="UH-05" src="https://github.com/user-attachments/assets/c6d746b8-f822-424a-99bc-4f10d69e0f00" />
+</br>
+
+Second Puzzle Panel (Validated / Next):
+<img width="1159" height="751" alt="UH-06" src="https://github.com/user-attachments/assets/ca752e20-17fe-43e4-8f7f-f12cc347839e" />
+</br>
+
+Third Puzzle Panel (Code Keypad):
+<img width="1159" height="751" alt="UH-07" src="https://github.com/user-attachments/assets/c864389b-6664-4733-b96b-9fe987a7df05" />
+</br>
+
+Level Victory Screen:
+<img width="1159" height="751" alt="UH-08" src="https://github.com/user-attachments/assets/e4ded0b8-b8fc-4c87-bc53-330e05204cd5" />
+</br>
+
+Level Reward Screen (Key Obtained):
+<img width="1159" height="751" alt="UH-09" src="https://github.com/user-attachments/assets/25d99d3a-5d8b-4ed2-a38a-c105b90685a9" />
+</br>
+
+Level 3 Summary / Transition Screen:
+<img width="1159" height="751" alt="UH-10" src="https://github.com/user-attachments/assets/9813be28-457b-4645-b22e-41f90bd04268" />
+</br>
 
 ### ⚡ Development Workflow
 The team implements an agile framework to organize and track project deliveries:
