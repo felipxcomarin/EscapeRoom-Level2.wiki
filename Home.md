@@ -67,7 +67,7 @@ Main Features
 
 | General Architecture | Components Diagram (Frontend / Backend) |
 | :---: | :---: |
-| %3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20edge%3D%221%22%20parent%3D%221%22%20style%3D%22edgeStyle%3DorthogonalEdgeStyle%3Brounded%3D0%3BorthogonalLoop%3D1%3BjettySize%3Dauto%3Bhtml%3D1%3B%22%3E%3CmxGeometry%20relative%3D%221%22%20as%3D%22geometry%22%3E%3CmxPoint%20x%3D%22440%22%20y%3D%22340%22%20as%3D%22sourcePoint%22%2F%3E%3CmxPoint%20x%3D%22670%22%20y%3D%22340%22%20as%3D%22targetPoint%22%2F%3E%3C%2FmxGeometry%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E | *[ 🖼️ Diagram Pending ]* |
+|*[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
 | *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
 | **Activity / Level Flow Diagram** | |
