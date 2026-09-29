@@ -65,13 +65,15 @@ Main Features
 
 ### 📌 System Diagrams
 
-| General Architecture | Components Diagram (Frontend / Backend) |
+| General Archit
+
+ecture | Components Diagram (Frontend / Backend) |
 | :---: | :---: |
-|codigo de imagen aqui |codigo de imagen aqui |
+|<img width="2372" height="642" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/ade6b1a0-7140-4d61-9ca4-b3111b43a574" />| *[ 🖼️ Diagram Pending ]* |
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
-| codigo de imagen aqui| codigo de imagen aqui |
+| *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
 | **Activity / Level Flow Diagram** | |
-| codigo de imagen aqui | |
+| *[ 🖼️ Diagram Pending ]* | |
 
 ### 🎨 UI/UX Mockups and Prototypes
 
