@@ -48,6 +48,29 @@ Main Features
 | Pruebas API | Postman |
 | IDE | Visual Studio Code / Android Studio |
 
+
+### 📌 System Diagrams
+
+General Architecture: (Insert image here)
+
+Components Diagram (Frontend / Backend): (Insert image here)
+
+Class Diagram: (Insert image here)
+
+Deployment Diagram (Client - Server - DB): (Insert image here)
+
+Activity / Level Flow Diagram: (Insert image here)
+
+### 🎨 UI/UX Mockups and Prototypes
+
+Main Screen / Menu: (Insert Figma design image here)
+
+Game Interface (Level 2 - Control Room): (Insert Figma design image here)
+
+Puzzle Panel and Numeric Keypad: (Insert Figma design image here)
+
+
+
 ### 👥 Development Team
 Juan Felipe Marín Restrepo — Scrum Master
 
