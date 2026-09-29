@@ -1,4 +1,4 @@
-### 🐶 NEXUS-9: ESCAPE LABORATORY
+## 🐶 NEXUS-9: ESCAPE LABORATORY
 
 ### *A Educational 2D Programming Escape Room Game*
 
@@ -35,21 +35,18 @@ Main Features
 🚪 Multi-level MVP structure including Control Room and logical challenges.
 
 ### 🛠️ Tech Stack
-Frontend: Flutter / Dart
 
-Backend: Node.js / Express
-
-Database: PostgreSQL
-
-API Architecture: REST
-
-UI/UX Design: Figma / Canva
-
-Project Management: Jira Software
-
-Version Control: Git / GitHub
-
-API Testing: Postman
+| Area | Technology |
+|---|---|
+| Frontend | Flutter / Dart |
+| Backend | Node.js / Express |
+| Base de datos | PostgreSQL |
+| API | REST |
+| Diseño | Figma / Canva |
+| Gestión | Jira Software |
+| Control de versiones | Git / GitHub |
+| Pruebas API | Postman |
+| IDE | Visual Studio Code / Android Studio |
 
 ### 👥 Development Team
 Juan Felipe Marín Restrepo — Scrum Master
