@@ -13,6 +13,16 @@ The objective is to create an educational 2D Escape Room where players solve pro
 
 The project follows the Scrum Framework, uses Jira Software for project management, Git & GitHub for version control, and GitHub as the official project documentation platform.
 
+
+### 👥 Development Team
+Juan Felipe Marín Restrepo — Scrum Master
+
+Dylan Yesid Cardona Posada — Developer
+
+Juan David Vinasco Pérez — Developer
+
+Karen Daniela Tamayo — Developer
+
 ### 🎮 Game Overview
 Story
 A brave female Jack Russell Terrier named K-9 wakes up trapped inside a mysterious high-tech laboratory filled with programming puzzles, encrypted terminals, and logical challenges.
@@ -69,15 +79,33 @@ Game Interface (Level 2 - Control Room): (Insert Figma design image here)
 
 Puzzle Panel and Numeric Keypad: (Insert Figma design image here)
 
+Aquí tienes las secciones traducidas al inglés con los emojis y palabras personalizadas para NEXUS-9, listas para copiar y pegar:
+
+### ⚡ Development Workflow
+The team implements an agile framework to organize and track project deliveries:
+
+Product Backlog Planning
+
+Sprint Planning
+
+Daily Standup & Tracking
+
+Sprint Review
+
+Retrospective & Continuous Improvement
+
+All tasks and assignments are managed through Jira Software.
+
+### 📊 Current Project Status
+🟢 Planning & Analysis ✔️
+🟢 Active Development 🔄
+🟡 Testing & QA ⏳
+🟣 MVP Deployment 🔜
 
 
-### 👥 Development Team
-Juan Felipe Marín Restrepo — Scrum Master
+### 📜 License & Academic Notes
+This repository was created exclusively for academic purposes.
 
-Dylan Yesid Cardona Posada — Developer
+Developed for the ADSO program at SENA.
 
-Juan David Vinasco Pérez — Developer
-
-Karen Daniela Tamayo — Developer
-
-Project developed under academic guidelines for SENA ADSO.
+© 2026 NEXUS-9 Team
