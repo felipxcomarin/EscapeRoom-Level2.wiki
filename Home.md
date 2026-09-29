@@ -58,6 +58,10 @@ Main Features
 | Pruebas API | Postman |
 | IDE | Visual Studio Code / Android Studio |
 
+### 🔗 Project Links
+- **🎨 Figma Workspace:** [View UI/UX Designs Here](Tu_Link_De_Figma_Aqui)
+- **📋 Jira Board:** [View Project Management Here](https://juanfelipemarinrestepo.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiY2JlMTAxN2M0NzZlNGM4NGI2NmIwMDZlOWVkMjRmMDIiLCJwIjoiaiJ9)
+
 
 ### 📌 System Diagrams
 
