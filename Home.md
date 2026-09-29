@@ -59,21 +59,19 @@ Main Features
 | IDE | Visual Studio Code / Android Studio |
 
 ### 🔗 Project Links
-- **🎨 Figma Workspace:** [View UI/UX Designs Here](Tu_Link_De_Figma_Aqui)
+- **🎨 Figma Workspace:** [View UI/UX Designs Here](https://www.figma.com/design/fAZwuiqL1dUvo6aENScdpN/Sin-t%C3%ADtulo?node-id=0-1&t=v0tUPjcIQVgs12Ty-1)
 - **📋 Jira Board:** [View Project Management Here](https://juanfelipemarinrestepo.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiY2JlMTAxN2M0NzZlNGM4NGI2NmIwMDZlOWVkMjRmMDIiLCJwIjoiaiJ9)
 
 
 ### 📌 System Diagrams
 
-General Architecture: (Insert image here)
-
-Components Diagram (Frontend / Backend): (Insert image here)
-
-Class Diagram: (Insert image here)
-
-Deployment Diagram (Client - Server - DB): (Insert image here)
-
-Activity / Level Flow Diagram: (Insert image here)
+| General Architecture | Components Diagram (Frontend / Backend) |
+| :---: | :---: |
+| *[ 🖼️️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
+| **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
+| *[ 🖼️ Diagram Pending ]* | *[ 🖼️ Diagram Pending ]* |
+| **Activity / Level Flow Diagram** | |
+| *[ 🖼️ Diagram Pending ]* | |
 
 ### 🎨 UI/UX Mockups and Prototypes
 
