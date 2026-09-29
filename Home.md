@@ -2,7 +2,7 @@
 
 ### *A Educational 2D Programming Escape Room Game*
 
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-brightgreen) ![METHODOLOGY](https://img.shields.io/badge/METHODOLOGY-SCRUM-blue) ![FRONTEND](https://img.shields.io/badge/FRONTEND-FLUTTER%20%2F%20DART-02569B) ![BACKEND](https://img.shields.io/badge/BACKEND-NODE.JS%20%2F%20EXPRESS-339933) ![DATABASE](https://img.shields.io/badge/DATABASE-POSTGRESQL-4169E1) ![API](https://img.shields.io/badge/API-REST-000000) ![PROJECT MANAGEMENT](https://img.shields.io/badge/JIRA-PROJECT%20MANAGEMENT-0052CC) ![VERSION CONTROL](https://img.shields.io/badge/GITHUB-VERSION%20CONTROL-181717)
+![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-brightgreen)  ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter) ![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart) ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js) ![Express](https://img.shields.io/badge/Express.js-REST-000000?logo=express) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql) ![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github) ![Jira](https://img.shields.io/badge/Jira-Project-0052CC?logo=jira) ![Figma](https://img.shields.io/badge/Figma-UX%2FUI-F24E1E?logo=figma)
 
 ### 🐶 Escape • Think • Solve • Win
 
