@@ -67,13 +67,12 @@ Main Features
 
 | General Architecture | Components Diagram (Frontend / Backend) |
 | :---: | :---: |
-|<img width="400" height="400" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/ade6b1a0-7140-4d61-9ca4-b3111b43a574" />| *[ 🖼️ Diagram Pending ]* |
+|<img width="400" height="400" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/ade6b1a0-7140-4d61-9ca4-b3111b43a574" />| <img width="400" height="400" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/521c79db-5df3-48f1-9fa3-757cfb405bf2" />|
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
 |<img width="400" height="400" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/c79dbfe9-cc23-41a5-91e1-116d7ca99493" />| *[ 🖼️ Diagram Pending ]* |
 | **Activity Diagram** | |
 |<img width="400" height="400" alt="diagrama de actividades2 drawio" src="https://github.com/user-attachments/assets/d3973b84-7b86-407b-be0f-9f3c98699b49" />| |
-| **Class Diagram** | |
-|<img width="400" height="400" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/521c79db-5df3-48f1-9fa3-757cfb405bf2" />| |
+
 
 ### 🎨 UI/UX Mockups and Prototypes
 
