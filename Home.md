@@ -69,8 +69,8 @@ Main Features
 | :---: | :---: |
 |<img width="400" height="400" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/ade6b1a0-7140-4d61-9ca4-b3111b43a574" />| <img width="400" height="400" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/521c79db-5df3-48f1-9fa3-757cfb405bf2" />|
 | **Class Diagram** | **Deployment Diagram (Client - Server - DB)** |
-|<img width="400" height="400" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/c79dbfe9-cc23-41a5-91e1-116d7ca99493" />| |
-| **Activity Diagram** |<img width="1282" height="750" alt="Diagrama de despliegue drawio" src="https://github.com/user-attachments/assets/db8418dd-4526-4011-a063-76e0a20af6aa" />|
+|<img width="400" height="400" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/c79dbfe9-cc23-41a5-91e1-116d7ca99493" />| <img width="400" height="400" alt="Diagrama de despliegue drawio" src="https://github.com/user-attachments/assets/9b249010-83b9-4d2e-9bfc-c6c2bc70fd33" />|
+| **Activity Diagram** ||
 |<img width="400" height="400" alt="diagrama de actividades2 drawio" src="https://github.com/user-attachments/assets/d3973b84-7b86-407b-be0f-9f3c98699b49" />| |
 
 
